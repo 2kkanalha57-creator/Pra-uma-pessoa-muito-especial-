@@ -395,6 +395,30 @@
       </div>
 
     </section>
+    
+<div class="galeria-fotos">
+
+  <div class="foto-romantica">
+    <img src="fotos/foto1.jpg" alt="Nossa primeira lembrança">
+    <p>Meu lugar favorito 💕</p>
+  </div>
+
+  <div class="foto-romantica">
+    <img src="fotos/foto2.jpg" alt="Um momento especial">
+    <p>Meu sorriso favorito</p>
+  </div>
+
+  <div class="foto-romantica">
+    <img src="fotos/foto3.jpg" alt="Uma lembrança inesquecível">
+    <p>Um dia especial</p>
+  </div>
+
+  <div class="foto-romantica">
+    <img src="fotos/foto4.jpg" alt="Mais uma lembrança nossa">
+    <p>Eu e você 💙</p>
+  </div>
+
+</div>
 
     <button class="button" onclick="showSurprise()">
       Tenho uma surpresa para você 💌
@@ -478,80 +502,3 @@
 </html>
 /* Galeria de fotos romântica */
 
-.gallery {
-  margin: 50px 0 30px;
-  padding: 25px 15px;
-  background: linear-gradient(
-    145deg,
-    #47162fdd,
-    #2a1024ee
-  );
-  border: 1px solid #d98bb533;
-  border-radius: 25px;
-  box-shadow: 0 15px 40px #00000033;
-}
-
-.gallery h2 {
-  font-family: 'Dancing Script', cursive;
-  font-size: 36px;
-  color: #ffc5df;
-  margin-bottom: 10px;
-}
-
-.gallery p {
-  color: #f6cddd;
-  font-size: 13px;
-  margin-bottom: 25px;
-}
-
-.photo-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-}
-
-.photo {
-  position: relative;
-  padding: 8px;
-  background: linear-gradient(135deg, #ffe0ee, #c98ba9);
-  border-radius: 12px;
-  box-shadow: 0 5px 20px #00000044;
-  transform: rotate(-2deg);
-  transition: 0.4s;
-}
-
-.photo:nth-child(even) {
-  transform: rotate(2deg);
-}
-
-.photo:hover {
-  transform: rotate(0deg) scale(1.04);
-  box-shadow: 0 0 25px #f5a6c899;
-  z-index: 2;
-}
-
-.photo img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  border-radius: 6px;
-}
-
-.photo span {
-  display: block;Screenshot_20261101_010259_Instagram.jpg
-  font-family: 'Dancing Script', cursive;
-  color: #5b203f;
-  font-size: 20px;
-  padding: 10px 0 5px;
-}
-
-@media (max-width: 400px) {
-  .photo-grid {
-    gap: 10px;
-  }
-
-  .photo span {
-    font-size: 17px;
-  }
-}
