@@ -1,0 +1,557 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para o meu amor 💙</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --vinho: #3d1028;
+      --rosa: #f5a6c8;
+      --rosa-claro: #ffe0ee;
+      --azul: #91baff;
+      --azul-claro: #d8e8ff;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at top, #591b3d 0%, transparent 55%),
+        linear-gradient(160deg, #180a18, #310e25 55%, #160a1b);
+      color: #fff1f7;
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .stars {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        radial-gradient(2px 2px at 20% 30%, #ffffffaa 50%, transparent),
+        radial-gradient(2px 2px at 70% 60%, #f5a6c899 50%, transparent),
+        radial-gradient(1px 1px at 40% 80%, #ffffffaa 50%, transparent),
+        radial-gradient(2px 2px at 85% 20%, #91baffaa 50%, transparent);
+      background-size: 250px 250px;
+      animation: sparkle 8s linear infinite;
+    }
+
+    @keyframes sparkle {
+      from { background-position: 0 0; }
+      to { background-position: 250px 250px; }
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      width: min(900px, 92%);
+      margin: auto;
+      padding: 30px 0 70px;
+      text-align: center;
+    }
+
+    .top-decoration {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .bear {
+      font-size: clamp(40px, 8vw, 75px);
+      filter: drop-shadow(0 0 15px #f5a6c855);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .bear.right {
+      animation-delay: 1.5s;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0) rotate(-3deg); }
+      50% { transform: translateY(-12px) rotate(3deg); }
+    }
+
+    .lilies {
+      width: clamp(90px, 20vw, 150px);
+      filter: drop-shadow(0 0 12px #91baff88);
+      animation: glow 4s ease-in-out infinite;
+    }
+
+    @keyframes glow {
+      0%, 100% { filter: drop-shadow(0 0 8px #91baff66); }
+      50% { filter: drop-shadow(0 0 22px #91baffcc); }
+    }
+
+    .eyebrow {
+      color: var(--rosa);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-size: 11px;
+      margin-top: 15px;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(48px, 10vw, 86px);
+      font-weight: 400;
+      color: #ffd3e5;
+      text-shadow: 0 0 25px #f5a6c855;
+      margin: 15px 0;
+    }
+
+    .subtitle {
+      color: #f6cddd;
+      font-size: 14px;
+      line-height: 1.8;
+      max-width: 500px;
+      margin: 0 auto 30px;
+    }
+
+    .divider {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      color: var(--rosa);
+      margin: 20px 0;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: "";
+      width: 65px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #e9a6c5);
+    }
+
+    .divider::after {
+      transform: rotate(180deg);
+    }
+
+    .letter {
+      text-align: left;
+      background: linear-gradient(145deg, #47162fdd, #2a1024ee);
+      border: 1px solid #d98bb533;
+      border-radius: 25px;
+      padding: clamp(22px, 5vw, 45px);
+      box-shadow: 0 20px 60px #00000044, inset 0 0 30px #f5a6c80a;
+      backdrop-filter: blur(10px);
+    }
+
+    .letter h2 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 32px;
+      color: #ffc5df;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .letter p {
+      color: #f9e4ee;
+      font-size: 14px;
+      line-height: 2;
+      margin-bottom: 17px;
+    }
+
+    .letter p:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .signature {
+      text-align: right;
+      color: #ffc5df;
+      font-family: 'Dancing Script', cursive;
+      font-size: 28px;
+      margin-top: 25px;
+    }
+
+    .button {
+      display: inline-block;
+      margin: 35px auto 15px;
+      padding: 15px 30px;
+      border: 1px solid #f8b7d2;
+      border-radius: 50px;
+      color: #fff1f7;
+      background: linear-gradient(135deg, #a6386c, #642347);
+      font-family: 'Poppins', sans-serif;
+      font-size: 13px;
+      letter-spacing: 1px;
+      cursor: pointer;
+      box-shadow: 0 0 25px #d65e9566;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 0 35px #f5a6c899;
+    }
+
+    .surprise {
+      display: none;
+      background: #42172fe8;
+      border: 1px solid #f5a6c855;
+      border-radius: 22px;
+      padding: 25px;
+      margin-top: 15px;
+      animation: appear 1s ease;
+    }
+
+    .surprise.show {
+      display: block;
+    }
+
+    .surprise h2 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 42px;
+      color: #ffc5df;
+      margin-bottom: 12px;
+    }
+
+    .surprise p {
+      font-size: 14px;
+      line-height: 1.9;
+      color: #ffe5f0;
+    }
+
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .footer {
+      margin-top: 40px;
+      color: #d9a5bd;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .floating-heart {
+      position: fixed;
+      bottom: -30px;
+      pointer-events: none;
+      z-index: 2;
+      animation: rise linear forwards;
+    }
+
+    @keyframes rise {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+      }
+      15% { opacity: 1; }
+      100% {
+        transform: translateY(-110vh) rotate(35deg);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding-top: 20px;
+      }
+
+      .letter {
+        border-radius: 18px;
+      }
+
+      .letter p {
+        font-size: 13px;
+      }
+
+      .letter h2 {
+        font-size: 29px;
+      }
+
+      .eyebrow {
+        letter-spacing: 2px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="stars"></div>
+
+  <main class="container">
+
+    <div class="top-decoration">
+
+      <span class="bear">🧸</span>
+
+      <svg class="lilies" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+        <g fill="#91baff" stroke="#d8e8ff" stroke-width="1.5">
+          <path d="M90 85 C45 65 35 20 65 25 C85 30 90 60 90 85Z"/>
+          <path d="M90 85 C135 65 145 20 115 25 C95 30 90 60 90 85Z"/>
+          <path d="M90 85 C45 105 15 75 30 55 C55 50 75 70 90 85Z"/>
+          <path d="M90 85 C135 105 165 75 150 55 C125 50 105 70 90 85Z"/>
+          <path d="M90 85 C65 125 90 155 90 145 C110 125 110 105 90 85Z"/>
+        </g>
+
+        <path d="M90 85 L90 175 M90 125 Q55 110 45 140"
+          fill="none" stroke="#70b58a" stroke-width="5"
+          stroke-linecap="round"/>
+
+        <g fill="#f9df9b">
+          <circle cx="90" cy="85" r="5"/>
+          <circle cx="80" cy="80" r="3"/>
+          <circle cx="100" cy="80" r="3"/>
+        </g>
+      </svg>
+
+      <span class="bear right">🧸</span>
+
+    </div>
+
+    <p class="eyebrow">Uma pequena declaração de amor</p>
+
+    <h1>Para o meu amor</h1>
+
+    <p class="subtitle">
+      Fiz esse cantinho com muito carinho, porque algumas pessoas
+      são especiais demais para caber apenas em palavras.
+    </p>
+
+    <div class="divider">♡</div>
+
+    <section class="letter">
+
+      <h2>Minha menina,</h2>
+
+      <p>
+        Eu queria que você soubesse o quanto você é especial para mim.
+        Talvez eu não tenha demonstrado isso da maneira que você merecia,
+        mas o que eu sinto por você é verdadeiro.
+      </p>
+
+      <p>
+        Eu reconheço todos os vacilos que cometi e sei que você me deu
+        várias chances. Sei também que, em muitos momentos, desperdicei
+        essas oportunidades e acabei te machucando.
+      </p>
+
+      <p>
+        Eu reconheço que te magoei bastante e sinto muito por isso.
+        Hoje, quem sofre sou eu, por estar sentindo na pele as consequências
+        das minhas próprias atitudes. Mas eu sei que você não merece
+        carregar a culpa pelos meus erros.
+      </p>
+
+      <p>
+        Eu sei que você me perdoou várias vezes e que, mesmo tentando
+        continuar, teve que esconder o quanto estava machucada.
+        Me dói saber que alguém que eu amo tanto passou por isso
+        por causa de mim.
+      </p>
+
+      <p>
+        Não quero que você esqueça o que aconteceu, nem que finja estar
+        bem comigo. Quero que você saiba que eu reconheço a sua dor
+        e que entendo que reconstruir a confiança leva tempo.
+      </p>
+
+      <p>
+        Eu não espero que tudo volte a ser como antes de uma hora para
+        outra. Quero conquistar novamente o seu carinho, a sua confiança
+        e a sua tranquilidade ao meu lado, com atitudes e não apenas
+        com palavras bonitas.
+      </p>
+
+      <p>
+        Eu te amo muito, muito. E, mesmo sabendo que errei, continuo
+        querendo fazer a minha parte para que a nossa história possa
+        ter um recomeço bonito, sincero e cheio de respeito.
+      </p>
+
+      <p>
+        Não quero te pressionar, nem te fazer sentir que precisa me dar
+        mais uma chance. Só quero que você saiba que o meu sentimento
+        é verdadeiro e que eu gostaria muito de cuidar melhor de você
+        e do que existe entre nós.
+      </p>
+
+      <p>
+        Obrigado por todas as chances, por cada momento e por tudo
+        que você já fez por mim. Eu sinto muito por ter te machucado.
+        Você merece ser amada com carinho, cuidado e sinceridade.
+      </p>
+
+      <div class="signature">
+        Com todo o meu amor, sempre. 💙
+      </div>
+
+    </section>
+
+    <button class="button" onclick="showSurprise()">
+      Tenho uma surpresa para você 💌
+    </button>
+
+    <section class="surprise" id="surprise">
+
+      <h2>Eu te amo muito!</h2>
+
+      <p>
+        Se eu pudesse te dar uma coisa neste momento,
+        seria a certeza de que você é muito especial para mim.
+        <br><br>
+        Que os nossos próximos capítulos sejam mais leves,
+        mais sinceros e cheios de carinho.
+        <br><br>
+        Você merece o melhor de mim. 💙
+      </p>
+
+      <div class="divider">♡</div>
+
+      <p style="font-family: 'Dancing Script', cursive; font-size: 25px;">
+        Você é o meu lírio azul.
+      </p>
+
+    </section>
+
+    <footer class="footer">
+      Feito com muito carinho, especialmente para você.
+      <br>
+      💗 🧸 💙
+    </footer>
+
+  </main>
+
+  <script>
+    function showSurprise() {
+      const surprise = document.getElementById("surprise");
+
+      surprise.classList.add("show");
+
+      surprise.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+      });
+
+      for (let i = 0; i < 30; i++) {
+        setTimeout(createHeart, i * 100);
+      }
+    }
+
+    function createHeart() {
+      const heart = document.createElement("div");
+
+      heart.className = "floating-heart";
+
+      const hearts = ["💗", "💖", "💕", "💙", "🤍"];
+
+      heart.textContent =
+        hearts[Math.floor(Math.random() * hearts.length)];
+
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (15 + Math.random() * 25) + "px";
+      heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 8000);
+    }
+
+    setInterval(() => {
+      if (Math.random() > 0.5) {
+        createHeart();
+      }
+    }, 1800);
+  </script>
+
+</body>
+</html>
+/* Galeria de fotos romântica */
+
+.gallery {
+  margin: 50px 0 30px;
+  padding: 25px 15px;
+  background: linear-gradient(
+    145deg,
+    #47162fdd,
+    #2a1024ee
+  );
+  border: 1px solid #d98bb533;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px #00000033;
+}
+
+.gallery h2 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 36px;
+  color: #ffc5df;
+  margin-bottom: 10px;
+}
+
+.gallery p {
+  color: #f6cddd;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.photo {
+  position: relative;
+  padding: 8px;
+  background: linear-gradient(135deg, #ffe0ee, #c98ba9);
+  border-radius: 12px;
+  box-shadow: 0 5px 20px #00000044;
+  transform: rotate(-2deg);
+  transition: 0.4s;
+}
+
+.photo:nth-child(even) {
+  transform: rotate(2deg);
+}
+
+.photo:hover {
+  transform: rotate(0deg) scale(1.04);
+  box-shadow: 0 0 25px #f5a6c899;
+  z-index: 2;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.photo span {
+  display: block;
+  font-family: 'Dancing Script', cursive;
+  color: #5b203f;
+  font-size: 20px;
+  padding: 10px 0 5px;
+}
+
+@media (max-width: 400px) {
+  .photo-grid {
+    gap: 10px;
+  }
+
+  .photo span {
+    font-size: 17px;
+  }
+}
